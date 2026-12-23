@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-23",
   "source": "Wikipedia: S&P 500 + Nasdaq-100 constituents",
   "benchmarks": [
     "SPY",
@@ -127,14 +127,6 @@
       ]
     },
     {
-      "symbol": "AES",
-      "name": "AES Corporation",
-      "sector": "Utilities",
-      "indices": [
-        "SP500"
-      ]
-    },
-    {
       "symbol": "AFL",
       "name": "Aflac",
       "sector": "Financials",
@@ -215,14 +207,6 @@
       ]
     },
     {
-      "symbol": "ALNY",
-      "name": "Alnylam Pharmaceuticals",
-      "sector": "Health Care",
-      "indices": [
-        "NDX"
-      ]
-    },
-    {
       "symbol": "AMAT",
       "name": "Applied Materials",
       "sector": "Information Technology",
@@ -296,6 +280,14 @@
       "sector": "Information Technology",
       "indices": [
         "SP500"
+      ]
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "sector": "Technology",
+      "indices": [
+        "NDX"
       ]
     },
     {
@@ -998,14 +990,6 @@
       ]
     },
     {
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "sector": "Technology",
-      "indices": [
-        "NDX"
-      ]
-    },
-    {
       "symbol": "CSCO",
       "name": "Cisco",
       "sector": "Information Technology",
@@ -1271,8 +1255,7 @@
       "name": "Dexcom",
       "sector": "Health Care",
       "indices": [
-        "SP500",
-        "NDX"
+        "SP500"
       ]
     },
     {
@@ -1758,7 +1741,8 @@
       "name": "General Motors",
       "sector": "Consumer Discretionary",
       "indices": [
-        "SP500"
+        "SP500",
+        "NDX"
       ]
     },
     {
@@ -1888,7 +1872,8 @@
       "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
       "indices": [
-        "SP500"
+        "SP500",
+        "NDX"
       ]
     },
     {
@@ -2264,7 +2249,8 @@
       "name": "Kimberly-Clark",
       "sector": "Consumer Staples",
       "indices": [
-        "SP500"
+        "SP500",
+        "NDX"
       ]
     },
     {
@@ -2484,8 +2470,7 @@
       "name": "Microchip Technology",
       "sector": "Information Technology",
       "indices": [
-        "SP500",
-        "NDX"
+        "SP500"
       ]
     },
     {
@@ -2502,6 +2487,14 @@
       "sector": "Financials",
       "indices": [
         "SP500"
+      ]
+    },
+    {
+      "symbol": "MDLN",
+      "name": "Medline Inc.",
+      "sector": "Health Care",
+      "indices": [
+        "NDX"
       ]
     },
     {
@@ -2904,8 +2897,7 @@
       "name": "Old Dominion",
       "sector": "Industrials",
       "indices": [
-        "SP500",
-        "NDX"
+        "SP500"
       ]
     },
     {
@@ -3294,6 +3286,14 @@
       ]
     },
     {
+      "symbol": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "indices": [
+        "SP500"
+      ]
+    },
+    {
       "symbol": "RL",
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
@@ -3436,6 +3436,14 @@
       "symbol": "SMCI",
       "name": "Supermicro",
       "sector": "Information Technology",
+      "indices": [
+        "SP500"
+      ]
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
       "indices": [
         "SP500"
       ]
@@ -3623,14 +3631,6 @@
       "symbol": "TDY",
       "name": "Teledyne Technologies",
       "sector": "Information Technology",
-      "indices": [
-        "SP500"
-      ]
-    },
-    {
-      "symbol": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
       "indices": [
         "SP500"
       ]
