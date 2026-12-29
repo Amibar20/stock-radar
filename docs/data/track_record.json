@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:21:17Z",
+  "updated": "2026-12-29T02:37:50Z",
   "rules": {
     "max_wait_bars": 5,
     "max_hold_bars": 20,
@@ -11,10 +11,10 @@
   },
   "summary": {
     "all": {
-      "ideas": 383,
+      "ideas": 389,
       "completed": 143,
       "open": 127,
-      "pending": 38,
+      "pending": 44,
       "not_triggered": 75,
       "targets": 21,
       "stops": 115,
@@ -49,10 +49,10 @@
       "min_completed_for_conclusion": 30
     },
     "il": {
-      "ideas": 120,
+      "ideas": 126,
       "completed": 25,
       "open": 57,
-      "pending": 1,
+      "pending": 7,
       "not_triggered": 37,
       "targets": 7,
       "stops": 15,
@@ -69,6 +69,138 @@
     }
   },
   "evaluations": [
+    {
+      "market": "il",
+      "symbol": "VRDS",
+      "name": "ורידיס",
+      "date": "2026-12-25",
+      "label": "research_buy",
+      "score": 78.8,
+      "entry": 47.8822,
+      "stop": 44.6259,
+      "target": 54.395,
+      "currency": "ILS",
+      "confidence": "high",
+      "id": "il:VRDS:2026-12-25",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "TEVA",
+      "name": "טבע",
+      "date": "2026-12-25",
+      "label": "research_buy",
+      "score": 73.2,
+      "entry": 131.96,
+      "stop": 126.7677,
+      "target": 142.3445,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:TEVA:2026-12-25",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "PTNR",
+      "name": "פרטנר",
+      "date": "2026-12-25",
+      "label": "research_buy",
+      "score": 71.4,
+      "entry": 37.381,
+      "stop": 35.5539,
+      "target": 41.0351,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:PTNR:2026-12-25",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "LUMI",
+      "name": "לאומי",
+      "date": "2026-12-25",
+      "label": "research_buy",
+      "score": 71.6,
+      "entry": 75.2106,
+      "stop": 72.8422,
+      "target": 79.9472,
+      "currency": "ILS",
+      "confidence": "high",
+      "id": "il:LUMI:2026-12-25",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "ISRA",
+      "name": "ישראמקו יהש",
+      "date": "2026-12-25",
+      "label": "research_buy",
+      "score": 81.0,
+      "entry": 2.2647,
+      "stop": 2.1485,
+      "target": 2.497,
+      "currency": "ILS",
+      "confidence": "high",
+      "id": "il:ISRA:2026-12-25",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "INRM",
+      "name": "אינרום",
+      "date": "2026-12-25",
+      "label": "research_buy",
+      "score": 73.0,
+      "entry": 28.4563,
+      "stop": 26.8143,
+      "target": 31.7404,
+      "currency": "ILS",
+      "confidence": "high",
+      "id": "il:INRM:2026-12-25",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
     {
       "market": "us",
       "symbol": "UHS",
@@ -352,7 +484,7 @@
       "exit_price": null,
       "r": -0.337,
       "pct": -0.0131,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 133.8,
       "last_close": 133.0
@@ -376,7 +508,7 @@
       "exit_price": null,
       "r": 0.845,
       "pct": 0.0415,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 119.9178,
       "last_close": 124.9
@@ -400,7 +532,7 @@
       "exit_price": null,
       "r": 1.048,
       "pct": 0.0513,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 228.7671,
       "last_close": 240.5
@@ -424,7 +556,7 @@
       "exit_price": null,
       "r": 0.727,
       "pct": 0.0379,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 2.189,
       "last_close": 2.272
@@ -448,7 +580,7 @@
       "exit_price": null,
       "r": 0.536,
       "pct": 0.0318,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 27.8446,
       "last_close": 28.73
@@ -762,7 +894,7 @@
       "exit_price": null,
       "r": -0.398,
       "pct": -0.0221,
-      "bench_pct": 0.0026,
+      "bench_pct": 0.0019,
       "bars_held": 2,
       "fill_price": 364.8525,
       "last_close": 356.8
@@ -786,7 +918,7 @@
       "exit_price": null,
       "r": 0.073,
       "pct": 0.003,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 132.6055,
       "last_close": 133.0
@@ -810,7 +942,7 @@
       "exit_price": null,
       "r": 0.522,
       "pct": 0.0272,
-      "bench_pct": 0.0026,
+      "bench_pct": 0.0019,
       "bars_held": 2,
       "fill_price": 2.205,
       "last_close": 2.272
@@ -834,7 +966,7 @@
       "exit_price": null,
       "r": -0.144,
       "pct": -0.0061,
-      "bench_pct": 0.0026,
+      "bench_pct": 0.0019,
       "bars_held": 2,
       "fill_price": 329.3,
       "last_close": 327.5
@@ -858,7 +990,7 @@
       "exit_price": null,
       "r": -0.082,
       "pct": -0.0038,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0065,
       "bars_held": 1,
       "fill_price": 465.7552,
       "last_close": 464.0
@@ -1478,7 +1610,7 @@
       "exit_price": null,
       "r": -0.812,
       "pct": -0.0334,
-      "bench_pct": 0.0033,
+      "bench_pct": 0.0027,
       "bars_held": 4,
       "fill_price": 5.3712,
       "last_close": 5.192
@@ -1502,7 +1634,7 @@
       "exit_price": null,
       "r": -0.542,
       "pct": -0.0258,
-      "bench_pct": 0.0033,
+      "bench_pct": 0.0027,
       "bars_held": 4,
       "fill_price": 12.462,
       "last_close": 12.14
@@ -1573,7 +1705,7 @@
       "exit_price": null,
       "r": 1.218,
       "pct": 0.0603,
-      "bench_pct": 0.0033,
+      "bench_pct": 0.0027,
       "bars_held": 4,
       "fill_price": 754.0,
       "last_close": 801.0
@@ -1869,7 +2001,7 @@
       "exit_price": null,
       "r": 0.359,
       "pct": 0.0161,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0066,
       "bars_held": 5,
       "fill_price": 130.4,
       "last_close": 133.0
@@ -1915,7 +2047,7 @@
       "exit_price": null,
       "r": 0.264,
       "pct": 0.0137,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0066,
       "bars_held": 5,
       "fill_price": 279.4585,
       "last_close": 283.3
@@ -1939,7 +2071,7 @@
       "exit_price": null,
       "r": -0.465,
       "pct": -0.027,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0066,
       "bars_held": 5,
       "fill_price": 21.2428,
       "last_close": 20.67
@@ -1985,7 +2117,7 @@
       "exit_price": null,
       "r": -0.187,
       "pct": -0.0076,
-      "bench_pct": 0.0033,
+      "bench_pct": 0.0027,
       "bars_held": 4,
       "fill_price": 61.577,
       "last_close": 61.11
@@ -2284,7 +2416,7 @@
       "exit_price": null,
       "r": 0.239,
       "pct": 0.0111,
-      "bench_pct": -0.0036,
+      "bench_pct": -0.0043,
       "bars_held": 6,
       "fill_price": 131.2,
       "last_close": 133.0
@@ -2330,7 +2462,7 @@
       "exit_price": null,
       "r": 0.288,
       "pct": 0.0154,
-      "bench_pct": -0.0036,
+      "bench_pct": -0.0043,
       "bars_held": 6,
       "fill_price": 78.9127,
       "last_close": 80.13
@@ -2354,7 +2486,7 @@
       "exit_price": null,
       "r": 0.879,
       "pct": 0.0348,
-      "bench_pct": -0.0036,
+      "bench_pct": -0.0043,
       "bars_held": 6,
       "fill_price": 120.695,
       "last_close": 124.9
@@ -2378,7 +2510,7 @@
       "exit_price": null,
       "r": 0.22,
       "pct": 0.0118,
-      "bench_pct": -0.0059,
+      "bench_pct": -0.0066,
       "bars_held": 5,
       "fill_price": 280.0014,
       "last_close": 283.3
@@ -2402,7 +2534,7 @@
       "exit_price": null,
       "r": -0.209,
       "pct": -0.0086,
-      "bench_pct": 0.0033,
+      "bench_pct": 0.0027,
       "bars_held": 4,
       "fill_price": 61.6418,
       "last_close": 61.11
@@ -2685,7 +2817,7 @@
       "exit_price": null,
       "r": 0.143,
       "pct": 0.0068,
-      "bench_pct": 0.0016,
+      "bench_pct": 0.001,
       "bars_held": 7,
       "fill_price": 132.1075,
       "last_close": 133.0
@@ -2731,7 +2863,7 @@
       "exit_price": null,
       "r": -0.482,
       "pct": -0.0242,
-      "bench_pct": 0.0016,
+      "bench_pct": 0.001,
       "bars_held": 7,
       "fill_price": 12.4416,
       "last_close": 12.14
@@ -2755,7 +2887,7 @@
       "exit_price": null,
       "r": 0.633,
       "pct": 0.0347,
-      "bench_pct": 0.0033,
+      "bench_pct": 0.0027,
       "bars_held": 4,
       "fill_price": 273.7939,
       "last_close": 283.3
@@ -2802,7 +2934,7 @@
       "exit_price": null,
       "r": -0.013,
       "pct": -0.0009,
-      "bench_pct": -0.0036,
+      "bench_pct": -0.0043,
       "bars_held": 6,
       "fill_price": 850.3,
       "last_close": 858.0
@@ -3128,7 +3260,7 @@
       "exit_price": null,
       "r": -0.785,
       "pct": -0.0345,
-      "bench_pct": 0.0039,
+      "bench_pct": 0.0033,
       "bars_held": 8,
       "fill_price": 5.3773,
       "last_close": 5.192
@@ -3175,7 +3307,7 @@
       "exit_price": null,
       "r": -0.465,
       "pct": -0.0239,
-      "bench_pct": 0.0016,
+      "bench_pct": 0.001,
       "bars_held": 7,
       "fill_price": 12.4371,
       "last_close": 12.14
@@ -3222,7 +3354,7 @@
       "exit_price": null,
       "r": 0.205,
       "pct": 0.0109,
-      "bench_pct": 0.0039,
+      "bench_pct": 0.0033,
       "bars_held": 8,
       "fill_price": 280.2549,
       "last_close": 283.3
@@ -3526,7 +3658,7 @@
       "exit_price": null,
       "r": -0.533,
       "pct": -0.0239,
-      "bench_pct": 0.0016,
+      "bench_pct": 0.001,
       "bars_held": 7,
       "fill_price": 5.3193,
       "last_close": 5.192
@@ -3596,7 +3728,7 @@
       "exit_price": null,
       "r": 0.36,
       "pct": 0.0197,
-      "bench_pct": 0.0039,
+      "bench_pct": 0.0033,
       "bars_held": 8,
       "fill_price": 277.8245,
       "last_close": 283.3
@@ -3642,7 +3774,7 @@
       "exit_price": null,
       "r": -0.135,
       "pct": -0.0084,
-      "bench_pct": 0.0016,
+      "bench_pct": 0.001,
       "bars_held": 7,
       "fill_price": 288.4166,
       "last_close": 286.0
@@ -3950,7 +4082,7 @@
       "exit_price": null,
       "r": -0.999,
       "pct": -0.0422,
-      "bench_pct": 0.016,
+      "bench_pct": 0.0154,
       "bars_held": 10,
       "fill_price": 5.393,
       "last_close": 5.192
@@ -3997,7 +4129,7 @@
       "exit_price": null,
       "r": 0.286,
       "pct": 0.0149,
-      "bench_pct": 0.0039,
+      "bench_pct": 0.0033,
       "bars_held": 8,
       "fill_price": 28.3071,
       "last_close": 28.73
@@ -4021,7 +4153,7 @@
       "exit_price": null,
       "r": 0.458,
       "pct": 0.0253,
-      "bench_pct": 0.016,
+      "bench_pct": 0.0154,
       "bars_held": 10,
       "fill_price": 276.3072,
       "last_close": 283.3
@@ -4045,7 +4177,7 @@
       "exit_price": null,
       "r": 0.46,
       "pct": 0.0235,
-      "bench_pct": 0.016,
+      "bench_pct": 0.0154,
       "bars_held": 10,
       "fill_price": 262.6,
       "last_close": 269.0
@@ -4372,7 +4504,7 @@
       "exit_price": null,
       "r": -0.777,
       "pct": -0.0329,
-      "bench_pct": 0.025,
+      "bench_pct": 0.0243,
       "bars_held": 11,
       "fill_price": 5.3684,
       "last_close": 5.192
@@ -4396,7 +4528,7 @@
       "exit_price": null,
       "r": 0.328,
       "pct": 0.0219,
-      "bench_pct": 0.025,
+      "bench_pct": 0.0243,
       "bars_held": 11,
       "fill_price": 78.4159,
       "last_close": 80.13
@@ -4465,7 +4597,7 @@
       "exit_price": null,
       "r": 0.327,
       "pct": 0.0172,
-      "bench_pct": 0.025,
+      "bench_pct": 0.0243,
       "bars_held": 11,
       "fill_price": 28.2437,
       "last_close": 28.73
@@ -4489,7 +4621,7 @@
       "exit_price": null,
       "r": 0.584,
       "pct": 0.0303,
-      "bench_pct": 0.016,
+      "bench_pct": 0.0154,
       "bars_held": 10,
       "fill_price": 261.0866,
       "last_close": 269.0
@@ -5349,7 +5481,7 @@
       "exit_price": null,
       "r": 0.523,
       "pct": 0.026,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 129.624,
       "last_close": 133.0
@@ -5373,7 +5505,7 @@
       "exit_price": null,
       "r": 0.563,
       "pct": 0.0283,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 121.4677,
       "last_close": 124.9
@@ -5397,7 +5529,7 @@
       "exit_price": null,
       "r": 0.174,
       "pct": 0.01,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 12.0203,
       "last_close": 12.14
@@ -5444,7 +5576,7 @@
       "exit_price": null,
       "r": 0.244,
       "pct": 0.0155,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 20.3537,
       "last_close": 20.67
@@ -5468,7 +5600,7 @@
       "exit_price": null,
       "r": 0.154,
       "pct": 0.0097,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 283.2583,
       "last_close": 286.0
@@ -5765,7 +5897,7 @@
       "exit_price": null,
       "r": -0.022,
       "pct": -0.0014,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 80.2454,
       "last_close": 80.13
@@ -5789,7 +5921,7 @@
       "exit_price": null,
       "r": 0.649,
       "pct": 0.034,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 120.7883,
       "last_close": 124.9
@@ -5813,7 +5945,7 @@
       "exit_price": null,
       "r": -0.148,
       "pct": -0.0101,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 526.7172,
       "last_close": 521.4
@@ -5882,7 +6014,7 @@
       "exit_price": null,
       "r": 0.3,
       "pct": 0.0195,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 280.5281,
       "last_close": 286.0
@@ -6228,7 +6360,7 @@
       "exit_price": null,
       "r": 0.358,
       "pct": 0.0239,
-      "bench_pct": 0.0234,
+      "bench_pct": 0.0227,
       "bars_held": 12,
       "fill_price": 78.2577,
       "last_close": 80.13
@@ -6274,7 +6406,7 @@
       "exit_price": null,
       "r": 0.671,
       "pct": 0.0409,
-      "bench_pct": 0.0252,
+      "bench_pct": 0.0245,
       "bars_held": 14,
       "fill_price": 11.6628,
       "last_close": 12.14
@@ -6590,7 +6722,7 @@
       "exit_price": null,
       "r": 0.036,
       "pct": 0.0024,
-      "bench_pct": 0.0381,
+      "bench_pct": 0.0374,
       "bars_held": 17,
       "fill_price": 79.9387,
       "last_close": 80.13
@@ -6614,7 +6746,7 @@
       "exit_price": null,
       "r": 0.778,
       "pct": 0.0423,
-      "bench_pct": 0.005,
+      "bench_pct": 0.0043,
       "bars_held": 16,
       "fill_price": 119.8284,
       "last_close": 124.9
@@ -6682,7 +6814,7 @@
       "exit_price": null,
       "r": 0.838,
       "pct": 0.0564,
-      "bench_pct": 0.0381,
+      "bench_pct": 0.0374,
       "bars_held": 17,
       "fill_price": 270.7244,
       "last_close": 286.0
@@ -7430,7 +7562,7 @@
       "exit_price": null,
       "r": 0.699,
       "pct": 0.0402,
-      "bench_pct": 0.0596,
+      "bench_pct": 0.0589,
       "bars_held": 19,
       "fill_price": 27.621,
       "last_close": 28.73
