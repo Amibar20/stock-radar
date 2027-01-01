@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:58:43Z",
+  "updated": "2027-01-01T20:53:53Z",
   "rules": {
     "max_wait_bars": 5,
     "max_hold_bars": 20,
@@ -11,10 +11,10 @@
   },
   "summary": {
     "all": {
-      "ideas": 449,
+      "ideas": 455,
       "completed": 175,
-      "open": 149,
-      "pending": 18,
+      "open": 154,
+      "pending": 19,
       "not_triggered": 107,
       "targets": 22,
       "stops": 137,
@@ -49,10 +49,10 @@
       "min_completed_for_conclusion": 30
     },
     "il": {
-      "ideas": 138,
+      "ideas": 144,
       "completed": 42,
-      "open": 56,
-      "pending": 2,
+      "open": 61,
+      "pending": 3,
       "not_triggered": 38,
       "targets": 7,
       "stops": 29,
@@ -69,6 +69,144 @@
     }
   },
   "evaluations": [
+    {
+      "market": "il",
+      "symbol": "PTNR",
+      "name": "פרטנר",
+      "date": "2026-12-31",
+      "label": "research_buy",
+      "score": 75.8,
+      "entry": 37.6187,
+      "stop": 35.7546,
+      "target": 41.3467,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:PTNR:2026-12-31",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "ISRA",
+      "name": "ישראמקו יהש",
+      "date": "2026-12-31",
+      "label": "research_buy",
+      "score": 88.0,
+      "entry": 2.1975,
+      "stop": 2.0745,
+      "target": 2.4436,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:ISRA:2026-12-31",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
+    {
+      "market": "il",
+      "symbol": "ILCO",
+      "name": "חברה לישראל",
+      "date": "2026-12-31",
+      "label": "research_buy",
+      "score": 75.0,
+      "entry": 82.7315,
+      "stop": 78.9331,
+      "target": 90.3283,
+      "currency": "ILS",
+      "confidence": "low",
+      "id": "il:ILCO:2026-12-31",
+      "status": "open",
+      "fill_date": "2027-01-01",
+      "exit_date": null,
+      "exit_price": null,
+      "r": -0.19,
+      "pct": -0.0087,
+      "bench_pct": 0.0,
+      "bars_held": 0,
+      "fill_price": 82.7315,
+      "last_close": 82.01
+    },
+    {
+      "market": "il",
+      "symbol": "FORTY",
+      "name": "פורמולה מערכות",
+      "date": "2026-12-31",
+      "label": "research_buy",
+      "score": 82.0,
+      "entry": 428.105,
+      "stop": 412.6117,
+      "target": 459.0917,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:FORTY:2026-12-31",
+      "status": "open",
+      "fill_date": "2027-01-01",
+      "exit_date": null,
+      "exit_price": null,
+      "r": -0.523,
+      "pct": -0.0189,
+      "bench_pct": 0.0,
+      "bars_held": 0,
+      "fill_price": 428.105,
+      "last_close": 420.0
+    },
+    {
+      "market": "il",
+      "symbol": "ELAL",
+      "name": "אל על",
+      "date": "2026-12-31",
+      "label": "research_buy",
+      "score": 85.8,
+      "entry": 20.8323,
+      "stop": 19.8259,
+      "target": 22.845,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:ELAL:2026-12-31",
+      "status": "open",
+      "fill_date": "2027-01-01",
+      "exit_date": null,
+      "exit_price": null,
+      "r": -0.112,
+      "pct": -0.0054,
+      "bench_pct": 0.0,
+      "bars_held": 0,
+      "fill_price": 20.8323,
+      "last_close": 20.72
+    },
+    {
+      "market": "il",
+      "symbol": "ARPT",
+      "name": "ארפורט סיטי",
+      "date": "2026-12-31",
+      "label": "research_buy",
+      "score": 78.0,
+      "entry": 60.9765,
+      "stop": 58.6153,
+      "target": 65.6989,
+      "currency": "ILS",
+      "confidence": "medium",
+      "id": "il:ARPT:2026-12-31",
+      "status": "pending",
+      "fill_date": null,
+      "exit_date": null,
+      "exit_price": null,
+      "r": null,
+      "pct": null,
+      "bench_pct": null,
+      "bars_held": 0
+    },
     {
       "market": "us",
       "symbol": "RSG",
@@ -370,12 +508,12 @@
       "fill_date": "2026-12-31",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.083,
-      "pct": 0.0029,
-      "bench_pct": 0.0,
-      "bars_held": 0,
+      "r": -0.092,
+      "pct": -0.0032,
+      "bench_pct": 0.001,
+      "bars_held": 1,
       "fill_price": 130.7,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -394,12 +532,12 @@
       "fill_date": "2026-12-31",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.119,
-      "pct": 0.006,
-      "bench_pct": 0.0,
-      "bars_held": 0,
+      "r": 0.597,
+      "pct": 0.0304,
+      "bench_pct": 0.001,
+      "bars_held": 1,
       "fill_price": 118.9808,
-      "last_close": 119.7
+      "last_close": 122.6
     },
     {
       "market": "il",
@@ -418,12 +556,12 @@
       "fill_date": "2026-12-31",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.007,
-      "pct": -0.0003,
-      "bench_pct": 0.0,
-      "bars_held": 0,
+      "r": -0.492,
+      "pct": -0.0197,
+      "bench_pct": 0.001,
+      "bars_held": 1,
       "fill_price": 335.6,
-      "last_close": 335.5
+      "last_close": 329.0
     },
     {
       "market": "il",
@@ -438,14 +576,16 @@
       "currency": "ILS",
       "confidence": "high",
       "id": "il:ESLT:2026-12-30",
-      "status": "pending",
-      "fill_date": null,
+      "status": "open",
+      "fill_date": "2027-01-01",
       "exit_date": null,
       "exit_price": null,
-      "r": null,
-      "pct": null,
-      "bench_pct": null,
-      "bars_held": 0
+      "r": -0.276,
+      "pct": -0.0118,
+      "bench_pct": 0.0,
+      "bars_held": 0,
+      "fill_price": 2798.0848,
+      "last_close": 2765.0
     },
     {
       "market": "il",
@@ -460,14 +600,16 @@
       "currency": "ILS",
       "confidence": "medium",
       "id": "il:ELAL:2026-12-30",
-      "status": "pending",
-      "fill_date": null,
+      "status": "open",
+      "fill_date": "2027-01-01",
       "exit_date": null,
       "exit_price": null,
-      "r": null,
-      "pct": null,
-      "bench_pct": null,
-      "bars_held": 0
+      "r": 0.069,
+      "pct": 0.0034,
+      "bench_pct": 0.0,
+      "bars_held": 0,
+      "fill_price": 20.6498,
+      "last_close": 20.72
     },
     {
       "market": "il",
@@ -486,12 +628,12 @@
       "fill_date": "2026-12-31",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.161,
-      "pct": 0.0074,
-      "bench_pct": 0.0,
-      "bars_held": 0,
+      "r": 0.164,
+      "pct": 0.0075,
+      "bench_pct": 0.001,
+      "bars_held": 1,
       "fill_price": 780.1243,
-      "last_close": 785.9
+      "last_close": 786.0
     },
     {
       "market": "us",
@@ -1072,12 +1214,12 @@
       "fill_date": "2026-12-29",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.143,
-      "pct": -0.0054,
-      "bench_pct": -0.0069,
-      "bars_held": 2,
+      "r": -0.302,
+      "pct": -0.0115,
+      "bench_pct": -0.0059,
+      "bars_held": 3,
       "fill_price": 132.8214,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -1096,12 +1238,12 @@
       "fill_date": "2026-12-30",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.079,
-      "pct": 0.005,
-      "bench_pct": -0.007,
-      "bars_held": 1,
+      "r": 0.171,
+      "pct": 0.0107,
+      "bench_pct": -0.006,
+      "bars_held": 2,
       "fill_price": 172.9425,
-      "last_close": 173.8
+      "last_close": 174.8
     },
     {
       "market": "il",
@@ -1120,12 +1262,12 @@
       "fill_date": "2026-12-29",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.925,
-      "pct": 0.0407,
-      "bench_pct": -0.0069,
-      "bars_held": 2,
+      "r": 0.333,
+      "pct": 0.0147,
+      "bench_pct": -0.0059,
+      "bars_held": 3,
       "fill_price": 2725.0184,
-      "last_close": 2836.0
+      "last_close": 2765.0
     },
     {
       "market": "il",
@@ -1144,12 +1286,12 @@
       "fill_date": "2026-12-29",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.202,
-      "pct": -0.0115,
-      "bench_pct": -0.0069,
-      "bars_held": 2,
+      "r": 0.023,
+      "pct": 0.0013,
+      "bench_pct": -0.0059,
+      "bars_held": 3,
       "fill_price": 117.245,
-      "last_close": 115.9
+      "last_close": 117.4
     },
     {
       "market": "il",
@@ -1168,12 +1310,12 @@
       "fill_date": "2026-12-29",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.195,
-      "pct": 0.0101,
-      "bench_pct": -0.0069,
-      "bars_held": 2,
+      "r": -0.066,
+      "pct": -0.0034,
+      "bench_pct": -0.0059,
+      "bars_held": 3,
       "fill_price": 20.7906,
-      "last_close": 21.0
+      "last_close": 20.72
     },
     {
       "market": "il",
@@ -1192,12 +1334,12 @@
       "fill_date": "2026-12-29",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.215,
-      "pct": 0.008,
-      "bench_pct": -0.0069,
-      "bars_held": 2,
+      "r": 0.233,
+      "pct": 0.0087,
+      "bench_pct": -0.0059,
+      "bars_held": 3,
       "fill_price": 60.8802,
-      "last_close": 61.37
+      "last_close": 61.41
     },
     {
       "market": "il",
@@ -1216,12 +1358,12 @@
       "fill_date": "2026-12-28",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.431,
-      "pct": -0.0293,
-      "bench_pct": -0.006,
-      "bars_held": 3,
+      "r": -0.237,
+      "pct": -0.0161,
+      "bench_pct": -0.005,
+      "bars_held": 4,
       "fill_price": 47.8822,
-      "last_close": 46.48
+      "last_close": 47.11
     },
     {
       "market": "il",
@@ -1240,12 +1382,12 @@
       "fill_date": "2026-12-29",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.027,
-      "pct": 0.0011,
-      "bench_pct": -0.0069,
-      "bars_held": 2,
+      "r": -0.127,
+      "pct": -0.005,
+      "bench_pct": -0.0059,
+      "bars_held": 3,
       "fill_price": 131.96,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -1264,12 +1406,12 @@
       "fill_date": "2026-12-28",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.47,
-      "pct": 0.023,
-      "bench_pct": -0.006,
-      "bars_held": 3,
+      "r": 0.596,
+      "pct": 0.0291,
+      "bench_pct": -0.005,
+      "bars_held": 4,
       "fill_price": 37.09,
-      "last_close": 38.24
+      "last_close": 38.47
     },
     {
       "market": "il",
@@ -1288,12 +1430,12 @@
       "fill_date": "2026-12-28",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.426,
-      "pct": 0.0134,
-      "bench_pct": -0.006,
-      "bars_held": 3,
+      "r": 1.178,
+      "pct": 0.0371,
+      "bench_pct": -0.005,
+      "bars_held": 4,
       "fill_price": 74.82,
-      "last_close": 76.22
+      "last_close": 78.0
     },
     {
       "market": "il",
@@ -1335,12 +1477,12 @@
       "fill_date": "2026-12-28",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.436,
-      "pct": -0.0252,
-      "bench_pct": -0.006,
-      "bars_held": 3,
+      "r": 0.24,
+      "pct": 0.0138,
+      "bench_pct": -0.005,
+      "bars_held": 4,
       "fill_price": 28.4563,
-      "last_close": 27.74
+      "last_close": 28.85
     },
     {
       "market": "us",
@@ -1907,12 +2049,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.509,
-      "pct": -0.0197,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": -0.662,
+      "pct": -0.0257,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 133.8,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -1931,12 +2073,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.037,
-      "pct": -0.0018,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": 0.455,
+      "pct": 0.0224,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 119.9178,
-      "last_close": 119.7
+      "last_close": 122.6
     },
     {
       "market": "il",
@@ -1955,12 +2097,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.923,
-      "pct": 0.0452,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": 0.601,
+      "pct": 0.0294,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 228.7671,
-      "last_close": 239.1
+      "last_close": 235.5
     },
     {
       "market": "il",
@@ -1979,12 +2121,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.254,
-      "pct": 0.0132,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": 0.701,
+      "pct": 0.0365,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 2.189,
-      "last_close": 2.218
+      "last_close": 2.269
     },
     {
       "market": "il",
@@ -2003,12 +2145,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.063,
-      "pct": -0.0038,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": 0.608,
+      "pct": 0.0361,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 27.8446,
-      "last_close": 27.74
+      "last_close": 28.85
     },
     {
       "market": "il",
@@ -2027,12 +2169,12 @@
       "fill_date": "2026-12-25",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.006,
-      "pct": 0.0003,
-      "bench_pct": -0.0115,
-      "bars_held": 4,
+      "r": 0.008,
+      "pct": 0.0004,
+      "bench_pct": -0.0105,
+      "bars_held": 5,
       "fill_price": 785.6851,
-      "last_close": 785.9
+      "last_close": 786.0
     },
     {
       "market": "us",
@@ -2342,12 +2484,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.094,
-      "pct": -0.0038,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": -0.243,
+      "pct": -0.0098,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 132.6055,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -2389,12 +2531,12 @@
       "fill_date": "2026-12-23",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.427,
-      "pct": 0.0182,
-      "bench_pct": -0.0096,
-      "bars_held": 6,
+      "r": -0.037,
+      "pct": -0.0016,
+      "bench_pct": -0.0086,
+      "bars_held": 7,
       "fill_price": 329.3,
-      "last_close": 335.5
+      "last_close": 329.0
     },
     {
       "market": "il",
@@ -2413,12 +2555,12 @@
       "fill_date": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.6,
-      "pct": -0.0276,
-      "bench_pct": -0.018,
-      "bars_held": 5,
+      "r": -0.66,
+      "pct": -0.0304,
+      "bench_pct": -0.017,
+      "bars_held": 6,
       "fill_price": 465.7552,
-      "last_close": 452.9
+      "last_close": 451.6
     },
     {
       "market": "il",
@@ -3099,12 +3241,12 @@
       "fill_date": "2026-12-25",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.328,
-      "pct": -0.0163,
-      "bench_pct": -0.0115,
-      "bars_held": 4,
+      "r": -0.385,
+      "pct": -0.0191,
+      "bench_pct": -0.0105,
+      "bars_held": 5,
       "fill_price": 460.3854,
-      "last_close": 452.9
+      "last_close": 451.6
     },
     {
       "market": "il",
@@ -3123,12 +3265,12 @@
       "fill_date": "2026-12-21",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.814,
-      "pct": 0.0403,
-      "bench_pct": -0.0089,
-      "bars_held": 8,
+      "r": 0.817,
+      "pct": 0.0405,
+      "bench_pct": -0.0079,
+      "bars_held": 9,
       "fill_price": 754.0,
-      "last_close": 785.9
+      "last_close": 786.0
     },
     {
       "market": "us",
@@ -3419,12 +3561,12 @@
       "fill_date": "2026-12-18",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.206,
-      "pct": 0.0092,
-      "bench_pct": -0.018,
-      "bars_held": 9,
+      "r": 0.07,
+      "pct": 0.0031,
+      "bench_pct": -0.017,
+      "bars_held": 10,
       "fill_price": 130.4,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -3465,12 +3607,12 @@
       "fill_date": "2026-12-18",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.044,
-      "pct": 0.0023,
-      "bench_pct": -0.018,
-      "bars_held": 9,
+      "r": 0.079,
+      "pct": 0.0041,
+      "bench_pct": -0.017,
+      "bars_held": 10,
       "fill_price": 279.4585,
-      "last_close": 280.1
+      "last_close": 280.6
     },
     {
       "market": "il",
@@ -3489,12 +3631,12 @@
       "fill_date": "2026-12-18",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.197,
-      "pct": -0.0114,
-      "bench_pct": -0.018,
-      "bars_held": 9,
+      "r": -0.424,
+      "pct": -0.0246,
+      "bench_pct": -0.017,
+      "bars_held": 10,
       "fill_price": 21.2428,
-      "last_close": 21.0
+      "last_close": 20.72
     },
     {
       "market": "il",
@@ -3535,12 +3677,12 @@
       "fill_date": "2026-12-21",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.083,
-      "pct": -0.0034,
-      "bench_pct": -0.0089,
-      "bars_held": 8,
+      "r": -0.067,
+      "pct": -0.0027,
+      "bench_pct": -0.0079,
+      "bars_held": 9,
       "fill_price": 61.577,
-      "last_close": 61.37
+      "last_close": 61.41
     },
     {
       "market": "us",
@@ -3834,12 +3976,12 @@
       "fill_date": "2026-12-17",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.092,
-      "pct": 0.0043,
-      "bench_pct": -0.0158,
-      "bars_held": 10,
+      "r": -0.039,
+      "pct": -0.0018,
+      "bench_pct": -0.0148,
+      "bars_held": 11,
       "fill_price": 131.2,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -3903,12 +4045,12 @@
       "fill_date": "2026-12-17",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.208,
-      "pct": -0.0082,
-      "bench_pct": -0.0158,
-      "bars_held": 10,
+      "r": 0.398,
+      "pct": 0.0158,
+      "bench_pct": -0.0148,
+      "bars_held": 11,
       "fill_price": 120.695,
-      "last_close": 119.7
+      "last_close": 122.6
     },
     {
       "market": "il",
@@ -3927,12 +4069,12 @@
       "fill_date": "2026-12-18",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.007,
-      "pct": 0.0004,
-      "bench_pct": -0.018,
-      "bars_held": 9,
+      "r": 0.04,
+      "pct": 0.0021,
+      "bench_pct": -0.017,
+      "bars_held": 10,
       "fill_price": 280.0014,
-      "last_close": 280.1
+      "last_close": 280.6
     },
     {
       "market": "il",
@@ -3951,12 +4093,12 @@
       "fill_date": "2026-12-21",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.107,
-      "pct": -0.0044,
-      "bench_pct": -0.0089,
-      "bars_held": 8,
+      "r": -0.091,
+      "pct": -0.0038,
+      "bench_pct": -0.0079,
+      "bars_held": 9,
       "fill_price": 61.6418,
-      "last_close": 61.37
+      "last_close": 61.41
     },
     {
       "market": "us",
@@ -4234,12 +4376,12 @@
       "fill_date": "2026-12-16",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.001,
-      "pct": -0.0001,
-      "bench_pct": -0.0106,
-      "bars_held": 11,
+      "r": -0.13,
+      "pct": -0.0061,
+      "bench_pct": -0.0096,
+      "bars_held": 12,
       "fill_price": 132.1075,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -4303,12 +4445,12 @@
       "fill_date": "2026-12-21",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.42,
-      "pct": 0.023,
-      "bench_pct": -0.0089,
-      "bars_held": 8,
+      "r": 0.453,
+      "pct": 0.0249,
+      "bench_pct": -0.0079,
+      "bars_held": 9,
       "fill_price": 273.7939,
-      "last_close": 280.1
+      "last_close": 280.6
     },
     {
       "market": "il",
@@ -4350,12 +4492,12 @@
       "fill_date": "2026-12-17",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.376,
-      "pct": -0.0245,
-      "bench_pct": -0.0158,
-      "bars_held": 10,
+      "r": 0.076,
+      "pct": 0.005,
+      "bench_pct": -0.0148,
+      "bars_held": 11,
       "fill_price": 850.3,
-      "last_close": 837.7
+      "last_close": 863.0
     },
     {
       "market": "us",
@@ -4767,12 +4909,12 @@
       "fill_date": "2026-12-15",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.01,
-      "pct": -0.0006,
-      "bench_pct": -0.0083,
-      "bars_held": 12,
+      "r": 0.023,
+      "pct": 0.0012,
+      "bench_pct": -0.0073,
+      "bars_held": 13,
       "fill_price": 280.2549,
-      "last_close": 280.1
+      "last_close": 280.6
     },
     {
       "market": "us",
@@ -5138,12 +5280,12 @@
       "fill_date": "2026-12-15",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.149,
-      "pct": 0.0082,
-      "bench_pct": -0.0083,
-      "bars_held": 12,
+      "r": 0.182,
+      "pct": 0.01,
+      "bench_pct": -0.0073,
+      "bars_held": 13,
       "fill_price": 277.8245,
-      "last_close": 280.1
+      "last_close": 280.6
     },
     {
       "market": "il",
@@ -5184,12 +5326,12 @@
       "fill_date": "2026-12-16",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.58,
-      "pct": -0.0361,
-      "bench_pct": -0.0106,
-      "bars_held": 11,
+      "r": -0.608,
+      "pct": -0.0379,
+      "bench_pct": -0.0096,
+      "bars_held": 12,
       "fill_price": 288.4166,
-      "last_close": 278.0
+      "last_close": 277.5
     },
     {
       "market": "us",
@@ -5537,12 +5679,12 @@
       "fill_date": "2026-12-15",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.383,
-      "pct": -0.02,
-      "bench_pct": -0.0083,
-      "bars_held": 12,
+      "r": 0.367,
+      "pct": 0.0192,
+      "bench_pct": -0.0073,
+      "bars_held": 13,
       "fill_price": 28.3071,
-      "last_close": 27.74
+      "last_close": 28.85
     },
     {
       "market": "il",
@@ -5561,12 +5703,12 @@
       "fill_date": "2026-12-11",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.248,
-      "pct": 0.0137,
-      "bench_pct": 0.0037,
-      "bars_held": 14,
+      "r": 0.281,
+      "pct": 0.0155,
+      "bench_pct": 0.0047,
+      "bars_held": 15,
       "fill_price": 276.3072,
-      "last_close": 280.1
+      "last_close": 280.6
     },
     {
       "market": "il",
@@ -5585,12 +5727,12 @@
       "fill_date": "2026-12-11",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.469,
-      "pct": -0.024,
-      "bench_pct": 0.0037,
-      "bars_held": 14,
+      "r": -0.409,
+      "pct": -0.021,
+      "bench_pct": 0.0047,
+      "bars_held": 15,
       "fill_price": 262.6,
-      "last_close": 256.5
+      "last_close": 257.3
     },
     {
       "market": "il",
@@ -5933,12 +6075,12 @@
       "fill_date": "2026-12-10",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.101,
-      "pct": -0.0067,
-      "bench_pct": 0.0125,
-      "bars_held": 15,
+      "r": 0.326,
+      "pct": 0.0217,
+      "bench_pct": 0.0135,
+      "bars_held": 16,
       "fill_price": 78.4159,
-      "last_close": 77.89
+      "last_close": 80.12
     },
     {
       "market": "il",
@@ -6002,12 +6144,12 @@
       "fill_date": "2026-12-10",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.338,
-      "pct": -0.0178,
-      "bench_pct": 0.0125,
-      "bars_held": 15,
+      "r": 0.407,
+      "pct": 0.0215,
+      "bench_pct": 0.0135,
+      "bars_held": 16,
       "fill_price": 28.2437,
-      "last_close": 27.74
+      "last_close": 28.85
     },
     {
       "market": "il",
@@ -6026,12 +6168,12 @@
       "fill_date": "2026-12-11",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.339,
-      "pct": -0.0176,
-      "bench_pct": 0.0037,
-      "bars_held": 14,
+      "r": -0.28,
+      "pct": -0.0145,
+      "bench_pct": 0.0047,
+      "bars_held": 15,
       "fill_price": 261.0866,
-      "last_close": 256.5
+      "last_close": 257.3
     },
     {
       "market": "us",
@@ -6886,12 +7028,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.384,
-      "pct": 0.0191,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": 0.26,
+      "pct": 0.0129,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 129.624,
-      "last_close": 132.1
+      "last_close": 131.3
     },
     {
       "market": "il",
@@ -6910,12 +7052,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.29,
-      "pct": -0.0146,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": 0.186,
+      "pct": 0.0093,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 121.4677,
-      "last_close": 119.7
+      "last_close": 122.6
     },
     {
       "market": "il",
@@ -6934,12 +7076,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.029,
-      "pct": -0.0017,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": 0.232,
+      "pct": 0.0133,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 12.0203,
-      "last_close": 12.0
+      "last_close": 12.18
     },
     {
       "market": "il",
@@ -6981,12 +7123,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.498,
-      "pct": 0.0318,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": 0.282,
+      "pct": 0.018,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 20.3537,
-      "last_close": 21.0
+      "last_close": 20.72
     },
     {
       "market": "il",
@@ -7005,12 +7147,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.295,
-      "pct": -0.0186,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": -0.323,
+      "pct": -0.0203,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 283.2583,
-      "last_close": 278.0
+      "last_close": 277.5
     },
     {
       "market": "us",
@@ -7325,12 +7467,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.172,
-      "pct": -0.009,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": 0.286,
+      "pct": 0.015,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 120.7883,
-      "last_close": 119.7
+      "last_close": 122.6
     },
     {
       "market": "il",
@@ -7349,12 +7491,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.437,
-      "pct": -0.0298,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": -0.646,
+      "pct": -0.0441,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 526.7172,
-      "last_close": 511.0
+      "last_close": 503.5
     },
     {
       "market": "il",
@@ -7418,12 +7560,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.139,
-      "pct": -0.009,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": -0.166,
+      "pct": -0.0108,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 280.5281,
-      "last_close": 278.0
+      "last_close": 277.5
     },
     {
       "market": "us",
@@ -7764,12 +7906,12 @@
       "fill_date": "2026-12-09",
       "exit_date": null,
       "exit_price": null,
-      "r": -0.07,
-      "pct": -0.0047,
-      "bench_pct": 0.0109,
-      "bars_held": 16,
+      "r": 0.356,
+      "pct": 0.0238,
+      "bench_pct": 0.0119,
+      "bars_held": 17,
       "fill_price": 78.2577,
-      "last_close": 77.89
+      "last_close": 80.12
     },
     {
       "market": "il",
@@ -7810,12 +7952,12 @@
       "fill_date": "2026-12-07",
       "exit_date": null,
       "exit_price": null,
-      "r": 0.474,
-      "pct": 0.0289,
-      "bench_pct": 0.0127,
-      "bars_held": 18,
+      "r": 0.727,
+      "pct": 0.0443,
+      "bench_pct": 0.0137,
+      "bars_held": 19,
       "fill_price": 11.6628,
-      "last_close": 12.0
+      "last_close": 12.18
     },
     {
       "market": "il",
